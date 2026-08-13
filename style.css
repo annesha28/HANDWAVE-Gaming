@@ -1,0 +1,236 @@
+body{
+    margin: 0;
+}
+.container{
+    display: grid;
+    grid-template-columns: repeat(6,1fr);
+    justify-content: center;
+}
+.timer{
+    grid-column: span 2;
+    display: flex;
+    position: sticky;
+    top: 0;;
+
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #432818;
+}
+.game{
+    background-color: #335c67;
+    grid-column: span 4;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+    
+    
+}
+button{
+    width: 200px;
+    height: 300px;
+    margin: 10px;
+    border: none;
+    background-color: beige;
+    border-radius: 10px;
+    box-shadow: 0px 5px 20px black;
+    
+}
+button:hover{
+    width: 220px;
+    height: 320px;
+    transition: 1S;
+    background-color: rgb(173, 173, 162);
+}
+
+.row{
+    display: flex;
+    justify-content: center;
+}
+.inside_game{
+    background-color: #e09f3e;
+    width: 80%;
+    margin-top: 20px;
+    padding-top: 35px;
+    padding-bottom: 35px;
+    border-radius: 20px;
+    margin-bottom: 20px;
+}
+.start{
+    border-radius: 20px;
+    font-size: 50px;
+    background-color: #99582a;
+    color: white;
+    width: fit-content;
+    padding-left: 20px;
+    padding-right: 20px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    border: solid rgb(73, 67, 67);
+}
+.start_div{
+    display: flex;
+    justify-content: center;
+}
+.inside_timer{
+    background-color: #bb9457;
+    width: 75%;
+    height:560px ;
+    border-radius: 20px;
+    padding: 20px;
+   
+}
+.start:hover{
+    box-shadow: 0px 5px 20px black;
+    cursor: pointer;
+}
+h2{
+    text-align: center;
+    color: white;
+    font-size: 100px;
+    box-shadow: 0px 5px 20px black;
+     width: 50%;
+    margin-left: 100px;
+    border: none;
+    border-radius: 5px;
+}
+h1{
+    font-size: 80px;
+    color: #f7ffe0;
+    text-align: center;
+    
+}
+.three{
+    position:absolute;
+    margin-left: 255px;
+    margin-top:40px;
+    font-size: 30px;
+   color:  #bb9457;
+  
+}
+.i{
+    position:absolute;
+    width: 200px;
+    height: 300px;
+    margin-right: 220px;
+    margin-top: 10px;
+   display: none;
+  border-radius: 10px;
+}
+
+.i2{
+    position:absolute;
+    width: 200px;
+    height: 300px;
+    display: none;
+    border-radius: 10px;
+    margin-top: 10px;
+   
+}
+.i3{
+    position:absolute;              
+    width: 200px;
+    height: 300px;
+    border-radius: 10px;
+    margin-top: 10px;
+    display: none;
+}
+.i4{position:absolute;
+    width: 200px;
+    height: 300px;
+    border-radius: 10px;
+   margin-top: 10px;
+   margin-left: 220px;
+  display: none;
+}
+.i1{
+    position:absolute;              
+    width: 200px;
+    height: 300px;
+    border-radius: 10px;
+    margin-top: 10px;
+   margin-left: 220px;
+   display: none;
+}
+.i5{
+    position:absolute;              
+    width: 200px;
+    height: 300px;
+    border-radius: 10px;
+    margin-top: 10px;
+    
+    display: none;
+}
+.i6{ position:absolute;              
+    width: 200px;
+    height: 300px;
+    border-radius: 10px;
+    margin-top: 10px;
+    margin-right: 220px;
+    display: none;
+ 
+}
+.i7{ position:absolute;
+    width: 200px;
+    height: 300px;
+    border-radius: 10px;
+   margin-top: 10px;
+  
+   margin-left: 220px;
+   display: none;
+}
+.bbb{ position:absolute;
+       margin-top: 800px;
+       width: 50px;
+       height: 20px;
+       margin-left: 400px;
+    
+}
+.bbb:hover{
+   rotate: none;
+   color: white;
+   background-color: black;
+   width: 55px;
+   height: 25px;
+   transition:0.5s;
+
+}
+.a{
+    text-decoration: none;
+    color: black;
+}
+.a:hover{
+    color: white;
+
+}
+.hh{
+position: absolute;  
+margin-bottom: 800px;
+font-size: 80px;
+animation-name: mymove;
+  animation-duration: 2s;
+}
+@keyframes mymove {
+    from {left: 0%;}
+    to {left: 20%;}
+  }
+  #hh{animation-timing-function: linear;}
+  .d1{ position: absolute;
+    background-color: white; 
+    
+  }
+  .p1{
+    position: absolute;
+    margin-left: 570px;
+    margin-top: 180px;
+  font-size: 50px;
+  }
+ .p2{
+    position: absolute;
+    margin-left: 650px;
+    margin-top: 220px;
+    font-style: bolder;
+   
+  }
+ 
+  
